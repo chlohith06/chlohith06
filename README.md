@@ -1,5 +1,6 @@
-<p align="center">
-  <img src="assets/github-banner.png" width="100%" alt="Lohith Chinni - Data Analyst Banner"/>
+<p align="center">  
+  <img src="github-banner.png" width="100%" alt="Chinni Lohith - Data Analyst Banner"/>
+  
 </p>
 
 
