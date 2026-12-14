@@ -1,3 +1,12 @@
+<p align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Lohith Chinni - Data Analyst Banner"/>
+</p>
+
+
+
+
+
+
 # Hi there, I'm Lohith Chinni 👋
 
 ### Aspiring Data Analyst | Python | SQL | Power BI | Excel
