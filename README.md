@@ -96,7 +96,7 @@ I am a Computer Science and Engineering student specializing in Big Data Analyti
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://linkedin.com/in/lohith-chinni-155973322](https://linkedin.com/in/lohith-chinni-155973322)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://github.com/chlohith06](https://github.com/chlohith06)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>   \</a> \</p>
+\<p align="left">   \<a href="[https://linkedin.com/in/lohith-chinni-155973322](https://linkedin.com/in/chinni-lohith-66b247452)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://github.com/chlohith06](https://github.com/chlohith06)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>   \</a> \</p>
 
 ---
 
